@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-11-29T23:48:40+00:00",
+      "fetched_at": "2026-12-01T08:25:19+00:00",
       "results": [
         {
           "attempts": 1,
@@ -44,11 +44,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 6423,
+          "chars": 6366,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "9054d805ac1c8f73",
+          "sha256": "09ea717850503363",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -76,7 +76,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 12885,
           "http_status": 200,
           "page": "sale",
@@ -98,23 +98,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
+          "changed": true,
           "chars": 1361,
           "http_status": 200,
           "page": "montbell-shop",
           "result": "ok",
-          "sha256": "db32a4f8d1ac54a9",
+          "sha256": "6f356c3131ef3284",
           "shop": "markis-minatomirai",
           "url": "https://www.mec-markis.jp/mm/shop/detail/?act=7918"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 22088,
+          "changed": true,
+          "chars": 22111,
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "4d7d24b06acd773f",
+          "sha256": "da0a2f67e2bcd4a4",
           "shop": "mammut",
           "url": "https://www.mammut.jp/news"
         },
@@ -132,11 +132,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 7426,
+          "chars": 7385,
           "http_status": 200,
           "page": "top",
           "result": "ok",
-          "sha256": "7e907134cfc43bd7",
+          "sha256": "48421b677f442124",
           "shop": "gregory",
           "url": "https://www.gregory.jp/"
         },
