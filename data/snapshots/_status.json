@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-01T08:25:19+00:00",
+      "fetched_at": "2026-12-02T14:57:50+00:00",
       "results": [
         {
           "attempts": 1,
@@ -44,11 +44,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 6366,
+          "chars": 6373,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "09ea717850503363",
+          "sha256": "216a77ac52101578",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -103,35 +103,35 @@
           "http_status": 200,
           "page": "montbell-shop",
           "result": "ok",
-          "sha256": "6f356c3131ef3284",
+          "sha256": "b2fbd47f9a68bab1",
           "shop": "markis-minatomirai",
           "url": "https://www.mec-markis.jp/mm/shop/detail/?act=7918"
         },
         {
           "attempts": 1,
           "changed": true,
-          "chars": 22111,
+          "chars": 22045,
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "da0a2f67e2bcd4a4",
+          "sha256": "30b6d6c05ed1b42a",
           "shop": "mammut",
           "url": "https://www.mammut.jp/news"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 4730,
+          "changed": true,
+          "chars": 4664,
           "http_status": 200,
           "page": "store",
           "result": "ok",
-          "sha256": "9ff11747b59a5aad",
+          "sha256": "38f45f3e7b6602cd",
           "shop": "mammut",
           "url": "https://www.mammut.jp/stores/mammut-store-%E6%A8%AA%E6%B5%9C"
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 7385,
           "http_status": 200,
           "page": "top",
