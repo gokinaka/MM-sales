@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-02T14:57:50+00:00",
+      "fetched_at": "2026-12-03T19:24:03+00:00",
       "results": [
         {
           "attempts": 1,
@@ -44,11 +44,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 6373,
+          "chars": 6050,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "216a77ac52101578",
+          "sha256": "a344b09d7dce3212",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -76,23 +76,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 12885,
+          "changed": true,
+          "chars": 12886,
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "69b44be54c132daf",
+          "sha256": "18feadf1b31d8907",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 2884,
+          "changed": true,
+          "chars": 2888,
           "http_status": 200,
           "page": "shop",
           "result": "ok",
-          "sha256": "21c5587497fb672d",
+          "sha256": "f23df00658b5b9da",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/yokohama"
         },
@@ -103,13 +103,13 @@
           "http_status": 200,
           "page": "montbell-shop",
           "result": "ok",
-          "sha256": "b2fbd47f9a68bab1",
+          "sha256": "4b4d7371d2bf8ddb",
           "shop": "markis-minatomirai",
           "url": "https://www.mec-markis.jp/mm/shop/detail/?act=7918"
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 22045,
           "http_status": 200,
           "page": "news",
@@ -120,7 +120,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 4664,
           "http_status": 200,
           "page": "store",
