@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-03T19:24:03+00:00",
+      "fetched_at": "2026-12-05T00:52:49+00:00",
       "results": [
         {
           "attempts": 1,
@@ -44,11 +44,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 6050,
+          "chars": 6036,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "a344b09d7dce3212",
+          "sha256": "12925e3c42274440",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -75,30 +75,24 @@
           "url": "https://www.ishii-sports.com/shop/yodobashiyokohama/"
         },
         {
-          "attempts": 1,
-          "changed": true,
-          "chars": 12886,
-          "http_status": 200,
+          "attempts": 3,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='kamoshika.co.jp', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='kamoshika.co.jp', port=443) at 0x7c528152b890>, 'Connection to kamoshika.co.jp timed out. (connect timeout=45)'))",
           "page": "sale",
-          "result": "ok",
-          "sha256": "18feadf1b31d8907",
+          "result": "error",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
-          "attempts": 1,
-          "changed": true,
-          "chars": 2888,
-          "http_status": 200,
+          "attempts": 3,
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='kamoshika.co.jp', port=443): Max retries exceeded with url: /yokohama (Caused by ConnectTimeoutError(<HTTPSConnection(host='kamoshika.co.jp', port=443) at 0x7c5281554740>, 'Connection to kamoshika.co.jp timed out. (connect timeout=45)'))",
           "page": "shop",
-          "result": "ok",
-          "sha256": "f23df00658b5b9da",
+          "result": "error",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/yokohama"
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 1361,
           "http_status": 200,
           "page": "montbell-shop",
@@ -109,12 +103,12 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 22045,
+          "changed": true,
+          "chars": 22215,
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "30b6d6c05ed1b42a",
+          "sha256": "90543d4275936531",
           "shop": "mammut",
           "url": "https://www.mammut.jp/news"
         },
@@ -131,23 +125,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 7385,
+          "changed": true,
+          "chars": 7396,
           "http_status": 200,
           "page": "top",
           "result": "ok",
-          "sha256": "48421b677f442124",
+          "sha256": "5032eed7b7c0c585",
           "shop": "gregory",
           "url": "https://www.gregory.jp/"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 9646,
+          "changed": true,
+          "chars": 9651,
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "553aac6d6900df1b",
+          "sha256": "4dad768418b7a517",
           "shop": "snowpeak",
           "url": "https://www.snowpeak.co.jp/news/"
         },
