@@ -125,16 +125,27 @@ class Renderer:
         self.timeout_ms = timeout * 1000
         self._pw = None
         self._browser = None
+        self._launch_error: Exception | None = None
 
     def _browser_or_start(self):
+        # 起動に失敗した後で再度 start() すると、止め損ねた前回のイベントループに
+        # ぶつかって無関係なエラーに化ける。以降のページは最初の原因で失敗させる。
+        if self._launch_error is not None:
+            raise RuntimeError(f"browser unavailable: {self._launch_error}")
         if self._browser is None:
             from playwright.sync_api import sync_playwright
 
             self._pw = sync_playwright().start()
-            # ブラウザを同梱済みでダウンロードできない環境向けの逃げ道。
-            self._browser = self._pw.chromium.launch(
-                executable_path=os.environ.get("CHROMIUM_EXECUTABLE") or None
-            )
+            try:
+                # ブラウザを同梱済みでダウンロードできない環境向けの逃げ道。
+                self._browser = self._pw.chromium.launch(
+                    executable_path=os.environ.get("CHROMIUM_EXECUTABLE") or None
+                )
+            except Exception as exc:
+                self._pw.stop()
+                self._pw = None
+                self._launch_error = exc
+                raise
         return self._browser
 
     def html(self, url: str) -> tuple[int, str]:
