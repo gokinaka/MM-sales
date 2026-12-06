@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-09-20",
+  "updated_at": "2026-12-06",
   "schema_note": "confidence=confirmed は一次情報(店舗公式ページ)で開始日・終了日・年を確認済みのものだけ。年号が書かれていない告知は inferred 以下にし、推定根拠を note に書く。",
   "events": [
-    {
-      "id": "montbell-friendfair-2026autumn-yokohama",
-      "shop_id": "montbell",
-      "title": "モンベルクラブ フレンドフェア2026秋 横浜",
-      "type": "event",
-      "start": "2026-10-03",
-      "end": "2026-10-04",
-      "area": "横浜",
-      "members_only": true,
-      "confidence": "confirmed",
-      "source_url": "https://club.montbell.jp/common/system/information/index.php?c=6",
-      "source_snapshot": "data/snapshots/montbell/club-news.txt",
-      "note": "2026/8/20付の新着情報に「横浜・大阪（10/3～4・10/31～11/1）」と記載。横浜が10/3-4。会員と同伴者のみ入場。アウトレットセールを併設。会場は未確認。"
-    },
     {
       "id": "montbell-orico-point-2026",
       "shop_id": "montbell",
@@ -29,6 +15,76 @@
       "source_url": "https://club.montbell.jp/common/system/information/index.php?c=6",
       "source_snapshot": "data/snapshots/montbell/club-news.txt",
       "note": "2026/9/14付。終了日のみ明記、開始日は未確認。店舗セールではなくカード利用特典。"
+    },
+    {
+      "id": "kamoshika-winterfair-2026",
+      "shop_id": "kamoshika-yokohama",
+      "title": "メンバーズバッグ会員限定 冬のフェア(15%OFF)",
+      "type": "fair",
+      "start": "2026-11-20",
+      "end": "2026-12-30",
+      "area": "横浜駅",
+      "members_only": true,
+      "confidence": "confirmed",
+      "source_url": "https://kamoshika.co.jp/feed",
+      "source_snapshot": "data/snapshots/kamoshika-yokohama/sale.txt",
+      "note": "2026-11-17公開の記事(全店)に「2026年11月20日(金)から12月30日(水)まで」と年込みで明記、曜日も一致。メンバーズバッグ利用で15%OFF(アウトレット品等は対象外)。期間中1,000円以上購入で2027オリジナルカレンダー進呈(なくなり次第終了)。12/30は17:00閉店。"
+    },
+    {
+      "id": "kamoshika-outletfes-2026dec",
+      "shop_id": "kamoshika-yokohama",
+      "title": "アウトレット祭(アウトレット品さらに10%OFF)",
+      "type": "sale",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "area": "横浜駅",
+      "members_only": true,
+      "confidence": "confirmed",
+      "source_url": "https://kamoshika.co.jp/feed",
+      "source_snapshot": "data/snapshots/kamoshika-yokohama/sale.txt",
+      "note": "2026-12-04公開の記事(全店)に「2026年12月7日(月)から12月13日(日)の7日間限定」と年込みで明記、曜日も一致。メンバーズバッグまたは公式アプリ利用でアウトレット商品が表示価格からさらに10%OFF(1,000円以上)。"
+    },
+    {
+      "id": "mammut-holiday-2026",
+      "shop_id": "mammut",
+      "title": "マムート ホリデーキャンペーン(ギフトラッピング無料ほか)",
+      "type": "campaign",
+      "start": "2026-12-04",
+      "end": null,
+      "area": "全国(店舗対象範囲は未確認)",
+      "members_only": false,
+      "confidence": "inferred",
+      "source_url": "https://www.mammut.jp/news",
+      "source_snapshot": "data/snapshots/mammut/news.txt",
+      "note": "ニュース一覧の2026.12の見出しに「12月4日(金)より「ホリデーキャンペーン」を開催」(2026-12-04は金曜で一致)。内容は店頭演出と期間限定の無料ギフトラッピング・メッセージカードで、値引きではない。終了日と、マムート 横浜(中区山下町)が対象店舗かはスナップショットからは不明。"
+    },
+    {
+      "id": "mammut-calendar-2026",
+      "shop_id": "mammut",
+      "title": "マムート・オリジナルカレンダー2027 プレゼント「カレンダーキャンペーン」",
+      "type": "campaign",
+      "start": "2026-12-04",
+      "end": null,
+      "area": "全国(対象店舗・条件は未確認)",
+      "members_only": false,
+      "confidence": "inferred",
+      "source_url": "https://www.mammut.jp/news",
+      "source_snapshot": "data/snapshots/mammut/news.txt",
+      "note": "ニュース一覧の2026.12の見出しに「カレンダーキャンペーンを12月4日より開催」。年はアーカイブ見出し(2026.12)から。終了日・購入条件・対象店舗(オンライン限定か店頭含むか)は見出しのみで不明。"
+    },
+    {
+      "id": "montbell-lift-ticket-2026",
+      "shop_id": "montbell",
+      "title": "モンベルクラブ会員限定 スノーリゾートリフト券プレゼント",
+      "type": "campaign",
+      "start": "2026-12-01",
+      "end": "2026-12-14",
+      "area": "全国",
+      "members_only": true,
+      "confidence": "inferred",
+      "source_url": "https://club.montbell.jp/common/system/information/index.php?c=6",
+      "source_snapshot": "data/snapshots/montbell/club-news.txt",
+      "note": "2026/12/1付の新着情報見出し「（12/1～12/14まで）」。年は掲載日から2026年と判断(本文に年・曜日の記載なし)。店舗セールではなく会員向けプレゼント企画で、応募方法・店舗での扱いは見出しのみのため不明。"
     }
   ],
   "known_recurring": [
@@ -36,13 +92,13 @@
       "shop_id": "kojitusanso-yokohama",
       "title": "会員限定 大感謝祭",
       "typical_period": "11月上旬〜12月上旬",
-      "note": "2026年の日程は未告知。検索で出る「11月8日(金)〜12月1日(日)」は2026年11月8日が日曜のため別年(2024年と推定)。カレンダーに入れてはいけない。"
+      "note": "2026年の日程は未告知。検索で出る「11月8日(金)〜12月1日(日)」は2026年11月8日が日曜のため別年(2024年と推定)。カレンダーに入れてはいけない。 2026-12-06時点でも横浜西口店のセールフィード(最新記事2026-10-24)に2026年の告知は無い。"
     },
     {
       "shop_id": "kojitusanso-yokohama",
       "title": "新春福袋 予約開始",
       "typical_period": "12月中旬",
-      "note": "過去実績で12月12日開始の年がある。未確認。"
+      "note": "過去実績で12月12日開始の年がある。未確認。 2026-12-06時点で告知なし。"
     },
     {
       "shop_id": "ishii-yodobashi-yokohama",
@@ -54,7 +110,7 @@
       "shop_id": "kamoshika-yokohama",
       "title": "メンバーズバッグ会員限定 季節フェア",
       "typical_period": "季節ごと(2026夏は6/19〜7/20)",
-      "note": "秋冬版は未告知。"
+      "note": "2026冬版は「冬のフェア」(11/20〜12/30)として告知済み → events に昇格。"
     }
   ]
 }
