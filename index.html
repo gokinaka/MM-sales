@@ -100,6 +100,15 @@ h2 {
   position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%);
   width: 5px; height: 5px; border-radius: 50%; background: var(--accent);
 }
+.now { border-left: 4px solid var(--accent); }
+.now.soon { border-left-color: var(--border); }
+.shop { font-size: 1.1rem; font-weight: 700; margin: 0 0 2px; }
+.now.soon .shop { font-size: 1rem; }
+.kind {
+  display: inline-block; font-size: .7rem; padding: 1px 7px; border-radius: 4px;
+  margin-right: 6px; vertical-align: middle; background: var(--text); color: var(--bg);
+}
+.left { color: var(--today); font-weight: 600; }
 .legend { color: var(--faint); font-size: .78rem; margin-top: 8px; }
 .empty { color: var(--faint); font-size: .85rem; font-style: normal; }
 a { color: var(--accent); }
@@ -175,6 +184,31 @@ function eventCard(ev, start, end) {
   }
   return card;
 }
+const KIND = { sale: "セール", fair: "フェア", campaign: "キャンペーン", event: "イベント" };
+
+function nowCard(ev, start, end, today, soon) {
+  const card = el("div", `card now${soon ? " soon" : ""}`);
+  card.append(el("p", "shop", ev.shop_name || ev.shop_id));
+  const title = el("p", "card-title");
+  if (KIND[ev.type]) title.append(el("span", "kind", KIND[ev.type]));
+  title.append(document.createTextNode(ev.title));
+  title.append(badges(ev));
+  card.append(title);
+  const meta = el("p", "card-meta");
+  if (soon) {
+    meta.append(el("span", "left", `${fmt(start)} から`));
+    if (end) meta.append(document.createTextNode(` 〜 ${fmt(end)}`));
+  } else if (end) {
+    const left = dayCount(today, end) - 1;
+    meta.append(el("span", "left", left === 0 ? "今日まで" : `あと${left}日`));
+    meta.append(document.createTextNode(`(${fmt(end)}まで)`));
+  } else {
+    meta.append(document.createTextNode("終了日未定"));
+  }
+  card.append(meta);
+  return card;
+}
+
 function monthBlock(year, month, dated, today) {
   const block = el("section", "month");
   block.append(el("p", "month-name", `${year}年${month + 1}月`));
@@ -217,11 +251,36 @@ function render(data) {
     `みなとみらい・横浜駅周辺の登山/キャンプ/スポーツ用品店 ・ データ更新 ${data.updated_at}`;
 
   const parsed = (data.events || []).map(ev => [ev, parseDate(ev.start), parseDate(ev.end)]);
+
+  // 開始日か終了日の片方しか分からないものも、分かっている側で判定する。
+  // 値引きのある sale/fair を先に出す。ポイントやプレゼントの campaign が
+  // 終了日の早さで上に来ると、肝心の値引きが埋もれる。
+  const rank = ev => (ev.type === "sale" || ev.type === "fair" ? 0 : 1);
+  const endTime = e => (e ? e.getTime() : Infinity);
+  const active = parsed
+    .filter(([, s, e]) => (s || e) && (!s || s <= today) && (!e || e >= today))
+    .sort(([a, , ae], [b, , be]) => rank(a) - rank(b) || endTime(ae) - endTime(be));
+  const weekAhead = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 7);
+  const upcoming = parsed
+    .filter(([, s]) => s && s > today && s <= weekAhead)
+    .sort(([, a], [, b]) => a - b);
+
+  main.append(el("h2", null, "今日やっているセール・キャンペーン"));
+  if (active.length) {
+    active.forEach(([ev, s, e]) => main.append(nowCard(ev, s, e, today, false)));
+  } else {
+    main.append(el("p", "empty", "今日開催中のセールは見つかっていません。"));
+  }
+  if (upcoming.length) {
+    main.append(el("h2", null, "7日以内に始まる"));
+    upcoming.forEach(([ev, s, e]) => main.append(nowCard(ev, s, e, today, true)));
+  }
+
   const dated = parsed.filter(([, s, e]) => s && e && dayCount(s, e) <= LONG_RUN_DAYS);
   const running = parsed.filter(([, s, e]) => !(s && e && dayCount(s, e) <= LONG_RUN_DAYS));
 
   if (running.length) {
-    main.append(el("h2", null, "期間中のキャンペーン"));
+    main.append(el("h2", null, "長期間・終了日未定のものの詳細"));
     running.forEach(([ev, s, e]) => main.append(eventCard(ev, s, e)));
   }
 

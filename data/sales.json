@@ -5,6 +5,7 @@
     {
       "id": "montbell-orico-point-2026",
       "shop_id": "montbell",
+      "shop_name": "モンベル(MARK IS みなとみらい店ほか)",
       "title": "オリコカード利用100万ポイント山分けキャンペーン",
       "type": "campaign",
       "start": null,
@@ -19,6 +20,7 @@
     {
       "id": "kamoshika-winterfair-2026",
       "shop_id": "kamoshika-yokohama",
+      "shop_name": "カモシカスポーツ 山の店・横浜店",
       "title": "メンバーズバッグ会員限定 冬のフェア(15%OFF)",
       "type": "fair",
       "start": "2026-11-20",
@@ -33,6 +35,7 @@
     {
       "id": "kamoshika-outletfes-2026dec",
       "shop_id": "kamoshika-yokohama",
+      "shop_name": "カモシカスポーツ 山の店・横浜店",
       "title": "アウトレット祭(アウトレット品さらに10%OFF)",
       "type": "sale",
       "start": "2026-12-07",
@@ -47,6 +50,7 @@
     {
       "id": "mammut-holiday-2026",
       "shop_id": "mammut",
+      "shop_name": "MAMMUT STORE 横浜",
       "title": "マムート ホリデーキャンペーン(ギフトラッピング無料ほか)",
       "type": "campaign",
       "start": "2026-12-04",
@@ -61,6 +65,7 @@
     {
       "id": "mammut-calendar-2026",
       "shop_id": "mammut",
+      "shop_name": "MAMMUT STORE 横浜",
       "title": "マムート・オリジナルカレンダー2027 プレゼント「カレンダーキャンペーン」",
       "type": "campaign",
       "start": "2026-12-04",
@@ -75,6 +80,7 @@
     {
       "id": "montbell-lift-ticket-2026",
       "shop_id": "montbell",
+      "shop_name": "モンベル(MARK IS みなとみらい店ほか)",
       "title": "モンベルクラブ会員限定 スノーリゾートリフト券プレゼント",
       "type": "campaign",
       "start": "2026-12-01",
