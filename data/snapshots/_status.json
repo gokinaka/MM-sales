@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-05T23:55:48+00:00",
+      "fetched_at": "2026-12-06T03:07:10+00:00",
       "results": [
         {
           "attempts": 1,
@@ -76,7 +76,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 11249,
           "http_status": 200,
           "page": "sale",
@@ -87,7 +87,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 3004,
           "http_status": 200,
           "page": "shop",
@@ -152,34 +152,46 @@
           "url": "https://www.snowpeak.co.jp/news/"
         },
         {
-          "error": "Error: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     playwright install                                     ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+          "changed": true,
+          "chars": 2364,
+          "http_status": 200,
           "page": "top",
           "rendered": true,
-          "result": "error",
+          "result": "ok",
+          "sha256": "f92ccc37aa811fdf",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
         {
-          "error": "Error: It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.",
+          "changed": true,
+          "chars": 4863,
+          "http_status": 200,
           "page": "top",
           "rendered": true,
-          "result": "error",
+          "result": "ok",
+          "sha256": "61be7315fcd739e7",
           "shop": "arcteryx",
           "url": "https://www.arcteryx.jp/"
         },
         {
-          "error": "Error: It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.",
+          "changed": true,
+          "chars": 7426,
+          "http_status": 200,
           "page": "top",
           "rendered": true,
-          "result": "error",
+          "result": "ok",
+          "sha256": "d718014ba040a84a",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
         {
-          "error": "Error: It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.",
+          "changed": true,
+          "chars": 2614,
+          "http_status": 200,
           "page": "store",
           "rendered": true,
-          "result": "error",
+          "result": "ok",
+          "sha256": "d72fd2539a08c48c",
           "shop": "keen-garage-yokohama",
           "url": "https://www.keenfootwear.jp/pages/keen-garages/keen-garage-yokohama"
         }
