@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-06T03:07:10+00:00",
+      "fetched_at": "2026-12-07T00:01:41+00:00",
       "results": [
         {
           "attempts": 1,
@@ -153,17 +153,17 @@
         },
         {
           "changed": true,
-          "chars": 2364,
+          "chars": 2393,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "f92ccc37aa811fdf",
+          "sha256": "98cbfa0b02522533",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
         {
-          "changed": true,
+          "changed": false,
           "chars": 4863,
           "http_status": 200,
           "page": "top",
@@ -175,23 +175,23 @@
         },
         {
           "changed": true,
-          "chars": 7426,
+          "chars": 8906,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "d718014ba040a84a",
+          "sha256": "8641cad4ae4821e3",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
         {
           "changed": true,
-          "chars": 2614,
+          "chars": 2526,
           "http_status": 200,
           "page": "store",
           "rendered": true,
           "result": "ok",
-          "sha256": "d72fd2539a08c48c",
+          "sha256": "0f78ae21587ffbea",
           "shop": "keen-garage-yokohama",
           "url": "https://www.keenfootwear.jp/pages/keen-garages/keen-garage-yokohama"
         }
