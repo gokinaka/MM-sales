@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-07T00:01:41+00:00",
+      "fetched_at": "2026-12-08T06:02:20+00:00",
       "results": [
         {
           "attempts": 1,
@@ -43,12 +43,12 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 6036,
+          "changed": true,
+          "chars": 6029,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "12925e3c42274440",
+          "sha256": "7589cbc7a7a528aa",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -76,23 +76,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
+          "changed": true,
           "chars": 11249,
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "a0b30e24cb70e3a0",
+          "sha256": "be8c81839de053ea",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 3004,
+          "changed": true,
+          "chars": 2976,
           "http_status": 200,
           "page": "shop",
           "result": "ok",
-          "sha256": "f7f604a99c98b326",
+          "sha256": "055b665bf9bc773d",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/yokohama"
         },
@@ -109,23 +109,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 22215,
+          "changed": true,
+          "chars": 310,
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "90543d4275936531",
+          "sha256": "40f6fd574265bffe",
           "shop": "mammut",
           "url": "https://www.mammut.jp/news"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 4664,
+          "changed": true,
+          "chars": 310,
           "http_status": 200,
           "page": "store",
           "result": "ok",
-          "sha256": "38f45f3e7b6602cd",
+          "sha256": "40f6fd574265bffe",
           "shop": "mammut",
           "url": "https://www.mammut.jp/stores/mammut-store-%E6%A8%AA%E6%B5%9C"
         },
@@ -142,23 +142,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 9651,
+          "changed": true,
+          "chars": 9675,
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "4dad768418b7a517",
+          "sha256": "7e3325820c86dac5",
           "shop": "snowpeak",
           "url": "https://www.snowpeak.co.jp/news/"
         },
         {
           "changed": true,
-          "chars": 2393,
+          "chars": 2370,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "98cbfa0b02522533",
+          "sha256": "6acfd05f18270c08",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,17 +175,17 @@
         },
         {
           "changed": true,
-          "chars": 8906,
+          "chars": 4094,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "8641cad4ae4821e3",
+          "sha256": "6969b7f6189f0cfe",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
         {
-          "changed": true,
+          "changed": false,
           "chars": 2526,
           "http_status": 200,
           "page": "store",
