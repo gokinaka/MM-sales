@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-08T06:02:20+00:00",
+      "fetched_at": "2026-12-09T03:28:02+00:00",
       "results": [
         {
           "attempts": 1,
@@ -43,7 +43,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 6029,
           "http_status": 200,
           "page": "corporate",
@@ -76,7 +76,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 11249,
           "http_status": 200,
           "page": "sale",
@@ -87,7 +87,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 2976,
           "http_status": 200,
           "page": "shop",
@@ -109,7 +109,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 310,
           "http_status": 200,
           "page": "news",
@@ -120,7 +120,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 310,
           "http_status": 200,
           "page": "store",
@@ -147,18 +147,18 @@
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "7e3325820c86dac5",
+          "sha256": "9107d51fd561e5e1",
           "shop": "snowpeak",
           "url": "https://www.snowpeak.co.jp/news/"
         },
         {
           "changed": true,
-          "chars": 2370,
+          "chars": 2352,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "6acfd05f18270c08",
+          "sha256": "f7b12729d9137ede",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,12 +175,12 @@
         },
         {
           "changed": true,
-          "chars": 4094,
+          "chars": 5599,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "6969b7f6189f0cfe",
+          "sha256": "456abef33b50536f",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
