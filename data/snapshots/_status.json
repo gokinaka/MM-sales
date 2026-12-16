@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-16T08:26:22+00:00",
+      "fetched_at": "2026-12-16T23:53:31+00:00",
       "results": [
         {
           "attempts": 1,
@@ -43,7 +43,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 6070,
           "http_status": 200,
           "page": "corporate",
@@ -55,11 +55,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 6594,
+          "chars": 6609,
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "bbe4cbbd45847957",
+          "sha256": "00cdeb7530b0a383",
           "shop": "ishii-yodobashi-yokohama",
           "url": "https://www.ishii-sports.com/category/sale/"
         },
@@ -81,13 +81,13 @@
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "c56570240071897b",
+          "sha256": "cd0dd2a47cebf561",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 2972,
           "http_status": 200,
           "page": "shop",
@@ -98,7 +98,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 1361,
           "http_status": 200,
           "page": "montbell-shop",
@@ -142,7 +142,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 9602,
           "http_status": 200,
           "page": "news",
@@ -153,34 +153,34 @@
         },
         {
           "changed": true,
-          "chars": 2384,
+          "chars": 2372,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "6f897e017eb2004d",
+          "sha256": "59890a29074baea4",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
         {
-          "changed": false,
-          "chars": 4848,
+          "changed": true,
+          "chars": 4830,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "6656d6614a53053f",
+          "sha256": "fcf1eeb497eb8778",
           "shop": "arcteryx",
           "url": "https://www.arcteryx.jp/"
         },
         {
           "changed": true,
-          "chars": 8799,
+          "chars": 6404,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "c1fa85d9d5c76d33",
+          "sha256": "eea2ae22ae4ba74f",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
