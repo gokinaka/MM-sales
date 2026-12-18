@@ -283,9 +283,9 @@ AR Model
 DUFFEL BAG XS
 ¥14,300
 (税込)
-6 colors
-+1 more
-+2
+7 colors
++2 more
++3
 AR Model
 クラシックバッグ
 サッチェルS
@@ -437,9 +437,9 @@ AR Model
 FINE DAY V2
 ¥22,000
 (税込)
-25 colors
-+20 more
-+21
+26 colors
++21 more
++22
 AR Model
 CLASSIC DAY
 ファインデイ V2
@@ -480,9 +480,9 @@ AR Model
 EASY PEASY DAY
 ¥22,000
 (税込)
-26 colors
-+21 more
-+22
+27 colors
++22 more
++23
 AR Model
 クラシックバッグ
 パデッドショルダーポーチM
@@ -498,9 +498,9 @@ AR Model
 TAILRUNNER V2
 ¥7,700
 (税込)
-24 colors
-+19 more
-+20
+25 colors
++20 more
++21
 AR Model
 クラシックバッグ
 ボートトートS
@@ -632,9 +632,9 @@ AR Model
 EASY PEASY DAY
 ¥22,000
 (税込)
-26 colors
-+21 more
-+22
+27 colors
++22 more
++23
 AR Model
 クラシックバッグ
 パデッドショルダーポーチM
@@ -650,9 +650,9 @@ AR Model
 TAILRUNNER V2
 ¥7,700
 (税込)
-24 colors
-+19 more
-+20
+25 colors
++20 more
++21
 AR Model
 クラシックバッグ
 ボートトートS
