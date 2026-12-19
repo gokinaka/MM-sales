@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-18T21:44:07+00:00",
+      "fetched_at": "2026-12-19T21:01:24+00:00",
       "results": [
         {
           "attempts": 1,
@@ -76,23 +76,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 10112,
+          "changed": true,
+          "chars": 9881,
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "5d31b5c80e07187f",
+          "sha256": "b92511339e425b6d",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 2972,
+          "changed": true,
+          "chars": 3000,
           "http_status": 200,
           "page": "shop",
           "result": "ok",
-          "sha256": "7f87037b5b5593ef",
+          "sha256": "e7a319d7645ec582",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/yokohama"
         },
@@ -131,7 +131,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 7484,
           "http_status": 200,
           "page": "top",
@@ -153,12 +153,12 @@
         },
         {
           "changed": true,
-          "chars": 2501,
+          "chars": 2494,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "f0e95aebae4631d4",
+          "sha256": "c1a0a1c542ee2fd3",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,12 +175,12 @@
         },
         {
           "changed": true,
-          "chars": 8916,
+          "chars": 4859,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "c971bf8f88fd8cdc",
+          "sha256": "28aa8cf8839c44ee",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
