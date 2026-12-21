@@ -104,6 +104,7 @@ h2 {
 .now.soon { border-left-color: var(--border); }
 .shop { font-size: 1.1rem; font-weight: 700; margin: 0 0 2px; }
 .now.soon .shop { font-size: 1rem; }
+.shop-sm { font-size: .95rem; font-weight: 700; margin: 0 0 2px; }
 .kind {
   display: inline-block; font-size: .7rem; padding: 1px 7px; border-radius: 4px;
   margin-right: 6px; vertical-align: middle; background: var(--text); color: var(--bg);
@@ -166,7 +167,10 @@ function periodLabel(start, end) {
 }
 function eventCard(ev, start, end) {
   const card = el("div", "card");
-  const title = el("p", "card-title", ev.title);
+  card.append(el("p", "shop-sm", ev.shop_name || ev.shop_id));
+  const title = el("p", "card-title");
+  if (KIND[ev.type]) title.append(el("span", "kind", KIND[ev.type]));
+  title.append(document.createTextNode(ev.title));
   title.append(badges(ev));
   card.append(title);
   const bits = [periodLabel(start, end)];
@@ -227,7 +231,7 @@ function monthBlock(year, month, dated, today) {
     cell.append(el("span", "n", String(d)));
     if (hits.length) {
       cell.append(el("span", "dot"));
-      cell.title = hits.map(([ev]) => ev.title).join(" / ");
+      cell.title = hits.map(([ev]) => `${ev.shop_name || ev.shop_id}: ${ev.title}`).join(" / ");
     }
     grid.append(cell);
   }
@@ -292,8 +296,11 @@ function render(data) {
 
   if ((data.known_recurring || []).length) {
     main.append(el("h2", null, "例年の傾向(日程未告知)"));
+    const shopNames = {};
+    (data.events || []).forEach(ev => { if (ev.shop_name) shopNames[ev.shop_id] = ev.shop_name; });
     data.known_recurring.forEach(r => {
       const card = el("div", "card");
+      card.append(el("p", "shop-sm", r.shop_name || shopNames[r.shop_id] || r.shop_id));
       card.append(el("p", "card-title", r.title));
       card.append(el("p", "card-meta", r.typical_period));
       if (r.note) card.append(el("p", "card-note", r.note));
