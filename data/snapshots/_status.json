@@ -1,27 +1,27 @@
 {
   "runs": {
     "blocked": {
-      "fetched_at": "2026-12-06T02:52:53+00:00",
+      "fetched_at": "2026-12-21T00:11:15+00:00",
       "results": [
         {
           "attempts": 1,
           "changed": true,
-          "chars": 916,
+          "chars": 987,
           "http_status": 200,
           "page": "top",
           "result": "ok",
-          "sha256": "8aeb941470dbd13a",
+          "sha256": "4ff3a8bfd5a47eb9",
           "shop": "montbell",
           "url": "https://www.montbell.jp/"
         },
         {
           "attempts": 1,
           "changed": true,
-          "chars": 1696,
+          "chars": 1761,
           "http_status": 200,
           "page": "club-news",
           "result": "ok",
-          "sha256": "56b94a32a059065d",
+          "sha256": "916e5bc6c284afc1",
           "shop": "montbell",
           "url": "https://club.montbell.jp/common/system/information/index.php?c=6"
         }
