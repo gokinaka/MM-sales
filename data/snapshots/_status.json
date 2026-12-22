@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-20T21:17:27+00:00",
+      "fetched_at": "2026-12-22T00:14:01+00:00",
       "results": [
         {
           "attempts": 1,
@@ -44,11 +44,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 6064,
+          "chars": 6069,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "e96cbb5e1b7e80b4",
+          "sha256": "4e8b1b3907e9b33e",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -76,34 +76,34 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 9881,
+          "changed": true,
+          "chars": 9920,
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "b92511339e425b6d",
+          "sha256": "c63f17676bd29ec9",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 3000,
+          "changed": true,
+          "chars": 2756,
           "http_status": 200,
           "page": "shop",
           "result": "ok",
-          "sha256": "e7a319d7645ec582",
+          "sha256": "d2cd655d3064fc9e",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/yokohama"
         },
         {
           "attempts": 1,
-          "changed": false,
+          "changed": true,
           "chars": 1361,
           "http_status": 200,
           "page": "montbell-shop",
           "result": "ok",
-          "sha256": "f4103179beed5e64",
+          "sha256": "5ad04f310a8a02e8",
           "shop": "markis-minatomirai",
           "url": "https://www.mec-markis.jp/mm/shop/detail/?act=7918"
         },
@@ -131,34 +131,34 @@
         },
         {
           "attempts": 1,
-          "changed": false,
+          "changed": true,
           "chars": 7484,
           "http_status": 200,
           "page": "top",
           "result": "ok",
-          "sha256": "311caddd14a3f385",
+          "sha256": "c9118b0efbf6f25e",
           "shop": "gregory",
           "url": "https://www.gregory.jp/"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 9602,
+          "changed": true,
+          "chars": 9560,
           "http_status": 200,
           "page": "news",
           "result": "ok",
-          "sha256": "8937c5676c725b22",
+          "sha256": "8c60876f58c4f99b",
           "shop": "snowpeak",
           "url": "https://www.snowpeak.co.jp/news/"
         },
         {
           "changed": true,
-          "chars": 2476,
+          "chars": 2492,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "6fe672622701bd3f",
+          "sha256": "c244d0c74bd6d2b4",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -180,18 +180,18 @@
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "c9b01279e1b5fb0f",
+          "sha256": "408cd76abbd9bc64",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
         {
-          "changed": false,
-          "chars": 2580,
+          "changed": true,
+          "chars": 2534,
           "http_status": 200,
           "page": "store",
           "rendered": true,
           "result": "ok",
-          "sha256": "131a462316de070e",
+          "sha256": "af8b2798250e8eee",
           "shop": "keen-garage-yokohama",
           "url": "https://www.keenfootwear.jp/pages/keen-garages/keen-garage-yokohama"
         }
