@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-22T22:52:19+00:00",
+      "fetched_at": "2026-12-23T22:43:26+00:00",
       "results": [
         {
           "attempts": 1,
@@ -43,12 +43,12 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 6069,
+          "changed": true,
+          "chars": 6039,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "4e8b1b3907e9b33e",
+          "sha256": "c483d00187a9089b",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -76,7 +76,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 8961,
           "http_status": 200,
           "page": "sale",
@@ -87,7 +87,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 2783,
           "http_status": 200,
           "page": "shop",
@@ -98,12 +98,12 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 1361,
+          "changed": true,
+          "chars": 1372,
           "http_status": 200,
           "page": "montbell-shop",
           "result": "ok",
-          "sha256": "5ad04f310a8a02e8",
+          "sha256": "9f30346942a3c92f",
           "shop": "markis-minatomirai",
           "url": "https://www.mec-markis.jp/mm/shop/detail/?act=7918"
         },
@@ -153,12 +153,12 @@
         },
         {
           "changed": true,
-          "chars": 2440,
+          "chars": 2499,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "9ca5180d4ed4f615",
+          "sha256": "46f949363af18afb",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,23 +175,23 @@
         },
         {
           "changed": true,
-          "chars": 4873,
+          "chars": 6549,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "f0f2bfb1b5e6422b",
+          "sha256": "eafbb587f9954aad",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
         {
-          "changed": false,
-          "chars": 2534,
+          "changed": true,
+          "chars": 2564,
           "http_status": 200,
           "page": "store",
           "rendered": true,
           "result": "ok",
-          "sha256": "af8b2798250e8eee",
+          "sha256": "89518770f72ec36d",
           "shop": "keen-garage-yokohama",
           "url": "https://www.keenfootwear.jp/pages/keen-garages/keen-garage-yokohama"
         }
