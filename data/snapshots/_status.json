@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-23T22:43:26+00:00",
+      "fetched_at": "2026-12-24T22:37:36+00:00",
       "results": [
         {
           "attempts": 1,
@@ -43,7 +43,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 6039,
           "http_status": 200,
           "page": "corporate",
@@ -98,7 +98,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 1372,
           "http_status": 200,
           "page": "montbell-shop",
@@ -131,12 +131,12 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 7484,
+          "changed": true,
+          "chars": 7529,
           "http_status": 200,
           "page": "top",
           "result": "ok",
-          "sha256": "c9118b0efbf6f25e",
+          "sha256": "5164a3c4950604a6",
           "shop": "gregory",
           "url": "https://www.gregory.jp/"
         },
@@ -153,39 +153,39 @@
         },
         {
           "changed": true,
-          "chars": 2499,
+          "chars": 2483,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "46f949363af18afb",
+          "sha256": "3e184edc5f29db04",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
         {
-          "changed": false,
-          "chars": 4886,
+          "changed": true,
+          "chars": 4916,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "26d6bdbe707d4a62",
+          "sha256": "fec7e711bfc699aa",
           "shop": "arcteryx",
           "url": "https://www.arcteryx.jp/"
         },
         {
           "changed": true,
-          "chars": 6549,
+          "chars": 9439,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "eafbb587f9954aad",
+          "sha256": "c000208fa0e401a9",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
         {
-          "changed": true,
+          "changed": false,
           "chars": 2564,
           "http_status": 200,
           "page": "store",
