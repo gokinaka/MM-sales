@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-25T22:37:54+00:00",
+      "fetched_at": "2026-12-26T21:33:08+00:00",
       "results": [
         {
           "attempts": 1,
@@ -44,11 +44,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 6018,
+          "chars": 5907,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "b5a8fab307575554",
+          "sha256": "137dc2b3e308e59c",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -77,33 +77,33 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 9064,
+          "chars": 9048,
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "e264c37fad038b51",
+          "sha256": "61ecacb3fefd86b2",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 2783,
+          "changed": true,
+          "chars": 2810,
           "http_status": 200,
           "page": "shop",
           "result": "ok",
-          "sha256": "45763e34cfefdbee",
+          "sha256": "bb8ffd60ed3437c6",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/yokohama"
         },
         {
           "attempts": 1,
-          "changed": false,
+          "changed": true,
           "chars": 1372,
           "http_status": 200,
           "page": "montbell-shop",
           "result": "ok",
-          "sha256": "9f30346942a3c92f",
+          "sha256": "ffb8bd725d2f1674",
           "shop": "markis-minatomirai",
           "url": "https://www.mec-markis.jp/mm/shop/detail/?act=7918"
         },
@@ -132,17 +132,17 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 7485,
+          "chars": 7491,
           "http_status": 200,
           "page": "top",
           "result": "ok",
-          "sha256": "54c46f38d34cff4f",
+          "sha256": "82a3b37cff76f690",
           "shop": "gregory",
           "url": "https://www.gregory.jp/"
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 9510,
           "http_status": 200,
           "page": "news",
@@ -153,12 +153,12 @@
         },
         {
           "changed": true,
-          "chars": 2458,
+          "chars": 2476,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "3fec23f50fa416cb",
+          "sha256": "e212d054e6ef3e82",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,17 +175,17 @@
         },
         {
           "changed": true,
-          "chars": 9738,
+          "chars": 9535,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "6a6ec14aba54eca4",
+          "sha256": "f4c72aa3ed37f972",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
         {
-          "changed": true,
+          "changed": false,
           "chars": 2441,
           "http_status": 200,
           "page": "store",
