@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-26T21:33:08+00:00",
+      "fetched_at": "2026-12-27T21:59:56+00:00",
       "results": [
         {
           "attempts": 1,
@@ -43,7 +43,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 5907,
           "http_status": 200,
           "page": "corporate",
@@ -76,7 +76,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 9048,
           "http_status": 200,
           "page": "sale",
@@ -87,7 +87,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 2810,
           "http_status": 200,
           "page": "shop",
@@ -103,7 +103,7 @@
           "http_status": 200,
           "page": "montbell-shop",
           "result": "ok",
-          "sha256": "ffb8bd725d2f1674",
+          "sha256": "9f30346942a3c92f",
           "shop": "markis-minatomirai",
           "url": "https://www.mec-markis.jp/mm/shop/detail/?act=7918"
         },
@@ -131,7 +131,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 7491,
           "http_status": 200,
           "page": "top",
@@ -153,12 +153,12 @@
         },
         {
           "changed": true,
-          "chars": 2476,
+          "chars": 2485,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "e212d054e6ef3e82",
+          "sha256": "867a7e83d273d592",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,12 +175,12 @@
         },
         {
           "changed": true,
-          "chars": 9535,
+          "chars": 9687,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "f4c72aa3ed37f972",
+          "sha256": "ec6b25262e04d053",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
