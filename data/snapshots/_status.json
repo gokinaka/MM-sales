@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-29T01:37:49+00:00",
+      "fetched_at": "2026-12-29T23:16:30+00:00",
       "results": [
         {
           "attempts": 1,
@@ -44,11 +44,11 @@
         {
           "attempts": 1,
           "changed": true,
-          "chars": 5902,
+          "chars": 6418,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "2ac2c8e88d6d96e1",
+          "sha256": "0411c36cd9061adc",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -76,23 +76,23 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 9048,
+          "changed": true,
+          "chars": 10917,
           "http_status": 200,
           "page": "sale",
           "result": "ok",
-          "sha256": "61ecacb3fefd86b2",
+          "sha256": "08b8a88ab9333d28",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/feed"
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 2810,
+          "changed": true,
+          "chars": 2833,
           "http_status": 200,
           "page": "shop",
           "result": "ok",
-          "sha256": "bb8ffd60ed3437c6",
+          "sha256": "627789b28aaa0bcb",
           "shop": "kamoshika-yokohama",
           "url": "https://kamoshika.co.jp/yokohama"
         },
@@ -153,12 +153,12 @@
         },
         {
           "changed": true,
-          "chars": 2476,
+          "chars": 2492,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "e212d054e6ef3e82",
+          "sha256": "02f3ac8a35a165e1",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,12 +175,12 @@
         },
         {
           "changed": true,
-          "chars": 9717,
+          "chars": 9726,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "8ac1bb28ef1db352",
+          "sha256": "8d2e923586f13b27",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
