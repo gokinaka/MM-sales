@@ -28,7 +28,7 @@
       ]
     },
     "runner": {
-      "fetched_at": "2026-12-27T21:59:56+00:00",
+      "fetched_at": "2026-12-29T01:37:49+00:00",
       "results": [
         {
           "attempts": 1,
@@ -43,12 +43,12 @@
         },
         {
           "attempts": 1,
-          "changed": false,
-          "chars": 5907,
+          "changed": true,
+          "chars": 5902,
           "http_status": 200,
           "page": "corporate",
           "result": "ok",
-          "sha256": "137dc2b3e308e59c",
+          "sha256": "2ac2c8e88d6d96e1",
           "shop": "kojitusanso-yokohama",
           "url": "https://www.kojitusanso.jp/"
         },
@@ -98,7 +98,7 @@
         },
         {
           "attempts": 1,
-          "changed": true,
+          "changed": false,
           "chars": 1372,
           "http_status": 200,
           "page": "montbell-shop",
@@ -153,12 +153,12 @@
         },
         {
           "changed": true,
-          "chars": 2485,
+          "chars": 2476,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "867a7e83d273d592",
+          "sha256": "e212d054e6ef3e82",
           "shop": "thenorthface",
           "url": "https://www.thenorthface.jp/"
         },
@@ -175,12 +175,12 @@
         },
         {
           "changed": true,
-          "chars": 9687,
+          "chars": 9717,
           "http_status": 200,
           "page": "top",
           "rendered": true,
           "result": "ok",
-          "sha256": "ec6b25262e04d053",
+          "sha256": "8ac1bb28ef1db352",
           "shop": "columbia",
           "url": "https://www.columbiasports.co.jp/"
         },
